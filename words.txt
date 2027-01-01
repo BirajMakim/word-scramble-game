@@ -1,0 +1,9 @@
+car
+cat
+man
+hero
+waterfall
+python
+java
+frontend
+chatgpt
